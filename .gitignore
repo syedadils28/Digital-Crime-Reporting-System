@@ -1,0 +1,12 @@
+# OS & Editor temporary files
+Thumbs.db
+Desktop.ini
+.DS_Store
+~$*
+*.tmp
+*.log
+.vscode/
+.idea/
+
+# Local report templates / temp drafts
+project_report/Report_temp/
