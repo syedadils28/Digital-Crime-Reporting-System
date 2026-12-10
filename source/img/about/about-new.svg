@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="Digital Crime Reporting and Community Safety">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061420"/>
+      <stop offset="55%" stop-color="#0b2234"/>
+      <stop offset="100%" stop-color="#112e42"/>
+    </linearGradient>
+
+    <radialGradient id="centerGlow" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#00abf0" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#00abf0" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#081b29" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="shieldStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5ce1ff"/>
+      <stop offset="50%" stop-color="#00abf0"/>
+      <stop offset="100%" stop-color="#00f9a6"/>
+    </linearGradient>
+
+    <linearGradient id="shieldFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#133852" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#071826" stop-opacity="0.96"/>
+    </linearGradient>
+
+    <linearGradient id="cardFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#163e5a" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0b2336" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <linearGradient id="cityGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0e2c42"/>
+      <stop offset="100%" stop-color="#05111b"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#020a10" flood-opacity="0.65"/>
+    </filter>
+
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#00abf0" stroke-width="0.6" stroke-opacity="0.09"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="600" fill="url(#bgGrad)"/>
+  <rect width="600" height="600" fill="url(#grid)"/>
+  <rect width="600" height="600" fill="url(#centerGlow)"/>
+
+  <!-- Concentric Radar Rings -->
+  <g fill="none" stroke="#00abf0" stroke-opacity="0.16">
+    <circle cx="300" cy="278" r="225" stroke-width="1" stroke-dasharray="6 8"/>
+    <circle cx="300" cy="278" r="175" stroke-width="1.2"/>
+    <circle cx="300" cy="278" r="128" stroke-width="1" stroke-dasharray="4 6" stroke-opacity="0.24"/>
+  </g>
+
+  <!-- Stylized City Skyline at Bottom -->
+  <g fill="url(#cityGrad)" stroke="#00abf0" stroke-opacity="0.18" stroke-width="1">
+    <rect x="18" y="458" width="46" height="142" rx="2"/>
+    <rect x="70" y="420" width="54" height="180" rx="2"/>
+    <rect x="130" y="445" width="44" height="155" rx="2"/>
+    <rect x="180" y="470" width="58" height="130" rx="2"/>
+    <rect x="362" y="468" width="56" height="132" rx="2"/>
+    <rect x="424" y="438" width="48" height="162" rx="2"/>
+    <rect x="478" y="415" width="58" height="185" rx="2"/>
+    <rect x="542" y="452" width="42" height="148" rx="2"/>
+  </g>
+
+  <!-- Subtle City Window Accents -->
+  <g fill="#00abf0" fill-opacity="0.28">
+    <rect x="82" y="436" width="8" height="8" rx="1"/>
+    <rect x="98" y="436" width="8" height="8" rx="1"/>
+    <rect x="82" y="454" width="8" height="8" rx="1"/>
+    <rect x="98" y="454" width="8" height="8" rx="1"/>
+    <rect x="490" y="432" width="8" height="8" rx="1"/>
+    <rect x="506" y="432" width="8" height="8" rx="1"/>
+    <rect x="490" y="450" width="8" height="8" rx="1"/>
+    <rect x="506" y="450" width="8" height="8" rx="1"/>
+    <rect x="436" y="456" width="7" height="7" rx="1"/>
+    <rect x="450" y="456" width="7" height="7" rx="1"/>
+    <rect x="142" y="462" width="7" height="7" rx="1"/>
+    <rect x="155" y="462" width="7" height="7" rx="1"/>
+  </g>
+
+  <!-- Network Arcs Linking Community Nodes -->
+  <g fill="none" stroke="#00abf0" stroke-width="1.5" stroke-opacity="0.35">
+    <path d="M 96 420 Q 175 340 240 315"/>
+    <path d="M 505 415 Q 425 340 360 315"/>
+    <path d="M 110 175 Q 200 185 245 215"/>
+    <path d="M 490 175 Q 400 185 355 215"/>
+  </g>
+
+  <!-- Network Nodes -->
+  <g fill="#00f9a6">
+    <circle cx="96" cy="420" r="4"/>
+    <circle cx="505" cy="415" r="4"/>
+    <circle cx="110" cy="175" r="4"/>
+    <circle cx="490" cy="175" r="4"/>
+  </g>
+
+  <!-- Main Digital Shield -->
+  <g filter="url(#cardShadow)">
+    <path d="M 300 108 L 432 158 L 432 282 C 432 372 368 438 300 470 C 232 438 168 372 168 282 L 168 158 Z"
+          fill="url(#shieldFill)" stroke="url(#shieldStroke)" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M 300 124 L 416 168 L 416 280 C 416 360 359 419 300 449 C 241 419 184 360 184 280 L 184 168 Z"
+          fill="none" stroke="#00abf0" stroke-width="1" stroke-opacity="0.35" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Digital Incident Report Document Inside Shield -->
+  <g filter="url(#cardShadow)">
+    <rect x="234" y="182" width="132" height="170" rx="14" fill="url(#cardFill)" stroke="#00abf0" stroke-width="2" stroke-opacity="0.8"/>
+
+    <!-- Top Header Bar of Document -->
+    <rect x="252" y="202" width="54" height="9" rx="4.5" fill="#00abf0"/>
+    <circle cx="342" cy="206.5" r="10" fill="#00f9a6" fill-opacity="0.18" stroke="#00f9a6" stroke-width="1.8"/>
+    <path d="M 337.5 206.5 L 341 210 L 347.5 203" fill="none" stroke="#00f9a6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Abstract Report Lines -->
+    <rect x="252" y="228" width="96" height="7" rx="3.5" fill="#d9eefb" fill-opacity="0.85"/>
+    <rect x="252" y="245" width="80" height="6" rx="3" fill="#8ab8d6" fill-opacity="0.55"/>
+    <rect x="252" y="261" width="90" height="6" rx="3" fill="#8ab8d6" fill-opacity="0.45"/>
+
+    <!-- Divider -->
+    <line x1="252" y1="281" x2="348" y2="281" stroke="#00abf0" stroke-width="1" stroke-opacity="0.28"/>
+
+    <!-- Location Pin + Verified Status Box -->
+    <rect x="252" y="294" width="96" height="40" rx="8" fill="#081b29" fill-opacity="0.75" stroke="#00abf0" stroke-width="1" stroke-opacity="0.35"/>
+    <path d="M 272 304 C 266.5 304 262 308.4 262 313.8 C 262 320.6 272 329 272 329 C 272 329 282 320.6 282 313.8 C 282 308.4 277.5 304 272 304 Z"
+          fill="#00abf0" fill-opacity="0.25" stroke="#00abf0" stroke-width="1.8"/>
+    <circle cx="272" cy="313.5" r="3" fill="#00f9a6"/>
+    <rect x="292" y="307" width="42" height="5.5" rx="2.75" fill="#d9eefb" fill-opacity="0.8"/>
+    <rect x="292" y="318" width="30" height="5" rx="2.5" fill="#00f9a6" fill-opacity="0.75"/>
+  </g>
+
+  <!-- Floating Top-Left Security Lock Card -->
+  <g filter="url(#cardShadow)">
+    <rect x="64" y="132" width="84" height="84" rx="16" fill="url(#cardFill)" stroke="#00abf0" stroke-width="1.8" stroke-opacity="0.75"/>
+    <rect x="92" y="168" width="28" height="22" rx="4" fill="#00abf0" fill-opacity="0.22" stroke="#00abf0" stroke-width="2"/>
+    <path d="M 98 168 L 98 161 A 8 8 0 0 1 114 161 L 114 168" fill="none" stroke="#5ce1ff" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="106" cy="179" r="2.6" fill="#00f9a6"/>
+  </g>
+
+  <!-- Floating Top-Right Quick Response / Signal Card -->
+  <g filter="url(#cardShadow)">
+    <rect x="452" y="132" width="84" height="84" rx="16" fill="url(#cardFill)" stroke="#00abf0" stroke-width="1.8" stroke-opacity="0.75"/>
+    <polyline points="468,176 481,176 488,158 497,191 505,169 512,176 522,176"
+              fill="none" stroke="#00f9a6" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" filter="url(#softGlow)"/>
+  </g>
+
+  <!-- Floating Bottom-Right Analytics Card -->
+  <g filter="url(#cardShadow)">
+    <rect x="444" y="330" width="96" height="68" rx="14" fill="url(#cardFill)" stroke="#00abf0" stroke-width="1.6" stroke-opacity="0.7"/>
+    <rect x="462" y="366" width="10" height="18" rx="3" fill="#00abf0" fill-opacity="0.65"/>
+    <rect x="479" y="356" width="10" height="28" rx="3" fill="#00abf0"/>
+    <rect x="496" y="362" width="10" height="22" rx="3" fill="#00abf0" fill-opacity="0.75"/>
+    <rect x="513" y="346" width="10" height="38" rx="3" fill="#00f9a6"/>
+  </g>
+
+  <!-- Floating Bottom-Left Shield / Badge Accent -->
+  <g filter="url(#cardShadow)">
+    <rect x="60" y="330" width="96" height="68" rx="14" fill="url(#cardFill)" stroke="#00abf0" stroke-width="1.6" stroke-opacity="0.7"/>
+    <circle cx="108" cy="364" r="18" fill="#00abf0" fill-opacity="0.16" stroke="#00abf0" stroke-width="1.8"/>
+    <path d="M 100 364 L 106 370 L 117 358" fill="none" stroke="#00f9a6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
